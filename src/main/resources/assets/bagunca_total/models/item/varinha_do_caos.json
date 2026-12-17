@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/handheld",
+  "textures": {
+    "layer0": "bagunca_total:item/varinha_do_caos"
+  }
+}

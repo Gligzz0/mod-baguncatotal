@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "NNN",
+    "NCN",
+    "NNN"
+  ],
+  "key": {
+    "N": "minecraft:gold_nugget",
+    "C": "minecraft:chest"
+  },
+  "result": {
+    "id": "bagunca_total:caixa_misteriosa",
+    "count": 1
+  }
+}

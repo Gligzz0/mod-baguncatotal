@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "RRR",
+    "RDR",
+    "RRR"
+  ],
+  "key": {
+    "R": "minecraft:red_dye",
+    "D": "minecraft:diamond"
+  },
+  "result": {
+    "id": "bagunca_total:nariz_de_palhaco",
+    "count": 1
+  }
+}

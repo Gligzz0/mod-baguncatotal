@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:block",
+  "random_sequence": "bagunca_total:blocks/gelatina_pula_pula",
+  "pools": [
+    {
+      "rolls": 1,
+      "bonus_rolls": 0,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "bagunca_total:gelatina_pula_pula"
+        }
+      ],
+      "conditions": [
+        {
+          "condition": "minecraft:survives_explosion"
+        }
+      ]
+    }
+  ]
+}

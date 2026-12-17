@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "minecraft:gold_ingot",
+    "minecraft:paper",
+    "bagunca_total:bloco_disco"
+  ],
+  "result": {
+    "id": "bagunca_total:bilhete_dourado",
+    "count": 1
+  }
+}

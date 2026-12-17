@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    " AE",
+    " BA",
+    "B  "
+  ],
+  "key": {
+    "A": "minecraft:amethyst_shard",
+    "E": "minecraft:ender_pearl",
+    "B": "minecraft:blaze_rod"
+  },
+  "result": {
+    "id": "bagunca_total:varinha_do_caos",
+    "count": 1
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "RGB",
+    "GLG",
+    "BGR"
+  ],
+  "key": {
+    "R": "minecraft:red_dye",
+    "G": "minecraft:lime_dye",
+    "B": "minecraft:blue_dye",
+    "L": "minecraft:redstone_lamp"
+  },
+  "result": {
+    "id": "bagunca_total:bloco_disco",
+    "count": 2
+  }
+}

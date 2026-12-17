@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:block",
+  "random_sequence": "bagunca_total:blocks/bloco_disco",
+  "pools": [
+    {
+      "rolls": 1,
+      "bonus_rolls": 0,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "bagunca_total:bloco_disco"
+        }
+      ],
+      "conditions": [
+        {
+          "condition": "minecraft:survives_explosion"
+        }
+      ]
+    }
+  ]
+}
