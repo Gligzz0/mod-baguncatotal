@@ -45,6 +45,7 @@ public final class ReiPalhacoBoss {
     private static final double MAX_HEALTH = 400.0;
 
     private static final Map<UUID, State> ACTIVE = new HashMap<>();
+    private static final java.util.Set<UUID> BOSS_IDS = new java.util.HashSet<>();
 
     private ReiPalhacoBoss() {}
 
@@ -91,7 +92,7 @@ public final class ReiPalhacoBoss {
     }
 
     private static boolean isBoss(Entity entity) {
-        return entity instanceof Mob mob && mob.getTags().contains(TAG);
+        return entity instanceof Mob && (BOSS_IDS.contains(entity.getUUID()) || ACTIVE.containsKey(entity.getUUID()));
     }
 
     private static void register(Mob boss) {
@@ -139,6 +140,7 @@ public final class ReiPalhacoBoss {
         boss.setCanPickUpLoot(false);
         boss.setPersistenceRequired();
         boss.addTag(TAG);
+        BOSS_IDS.add(boss.getUUID());
     }
 
     private static void set(Mob mob, Holder<Attribute> attribute, double value) {

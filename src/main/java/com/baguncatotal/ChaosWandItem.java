@@ -3,6 +3,7 @@ package com.baguncatotal;
 import net.minecraft.core.particles.ParticleTypes;
 import net.minecraft.network.chat.Component;
 import net.minecraft.server.level.ServerLevel;
+import net.minecraft.server.level.ServerPlayer;
 import net.minecraft.sounds.SoundEvents;
 import net.minecraft.sounds.SoundSource;
 import net.minecraft.util.RandomSource;
@@ -110,7 +111,9 @@ public class ChaosWandItem extends Item {
 
             case 7 -> { // Teletransporte até o alvo
                 level.sendParticles(ParticleTypes.PORTAL, pos.x, pos.y + 1, pos.z, 40, 0.4, 0.8, 0.4, 0.5);
-                player.randomTeleport(target.x, target.y, target.z, true);
+                if (player instanceof ServerPlayer sp) {
+                    sp.teleportTo(level, target.x, target.y, target.z, java.util.Set.<net.minecraft.world.entity.Relative>of(), sp.getYRot(), sp.getXRot(), true);
+                }
                 level.playSound(null, player.blockPosition(), SoundEvents.ENDERMAN_TELEPORT,
                         SoundSource.PLAYERS, 1.0F, 1.0F);
             }

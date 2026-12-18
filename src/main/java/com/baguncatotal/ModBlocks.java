@@ -8,7 +8,6 @@ import net.minecraft.resources.ResourceKey;
 import net.minecraft.world.item.BlockItem;
 import net.minecraft.world.item.Item;
 import net.minecraft.world.level.block.Block;
-import net.minecraft.world.level.block.SoundType;
 import net.minecraft.world.level.block.state.BlockBehaviour;
 import net.minecraft.world.level.material.MapColor;
 
@@ -18,20 +17,17 @@ public final class ModBlocks {
     public static final Block GELATINA_PULA_PULA = register("gelatina_pula_pula", BouncyBlock::new,
             BlockBehaviour.Properties.of()
                     .mapColor(MapColor.COLOR_PINK)
-                    .strength(0.5F)
-                    .sound(SoundType.SLIME_BLOCK));
+                    .strength(0.5F));
 
     public static final Block CAIXA_MISTERIOSA = register("caixa_misteriosa", Block::new,
             BlockBehaviour.Properties.of()
                     .mapColor(MapColor.GOLD)
-                    .strength(0.8F)
-                    .sound(SoundType.WOOD));
+                    .strength(0.8F));
 
     public static final Block BLOCO_DISCO = register("bloco_disco", Block::new,
             BlockBehaviour.Properties.of()
                     .mapColor(MapColor.COLOR_MAGENTA)
                     .strength(1.0F)
-                    .sound(SoundType.GLASS)
                     .lightLevel(state -> 15));
 
     private static Block register(String name, Function<BlockBehaviour.Properties, Block> factory,
